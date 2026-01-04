@@ -1,5 +1,5 @@
 .{
-    .name = .zig_playground,
+    .name = .zig_ruby_ext,
     .version = "0.0.1",
     .minimum_zig_version = "0.15.2",
     .paths = .{""},
